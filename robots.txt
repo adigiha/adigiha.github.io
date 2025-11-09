@@ -1,0 +1,4 @@
+User-Agent: *
+Disallow: 
+
+Sitemap: https://adigiha.github.io/adigiha/sitemap.txt
